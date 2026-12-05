@@ -1,0 +1,46 @@
+{
+  "nextOrderId": 1001,
+  "nextSettlementId": 501,
+  "products": [
+    {
+      "id": 1,
+      "sku": "DEMO-001",
+      "name": "Sample Rice 1kg",
+      "category": "Sample Products",
+      "unit": "pkt",
+      "hsn": "1006",
+      "price": 100,
+      "stock": 20,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 2,
+      "sku": "DEMO-002",
+      "name": "Sample Lentils 1kg",
+      "category": "Sample Products",
+      "unit": "pkt",
+      "hsn": "0713",
+      "price": 80,
+      "stock": 20,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 3,
+      "sku": "DEMO-003",
+      "name": "Sample Cooking Oil 1L",
+      "category": "Sample Products",
+      "unit": "btl",
+      "hsn": "1512",
+      "price": 120,
+      "stock": 20,
+      "reserved": 0,
+      "reorderLevel": 5
+    }
+  ],
+  "customers": [],
+  "orders": [],
+  "settlements": [],
+  "auditLog": []
+}
